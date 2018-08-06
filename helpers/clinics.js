@@ -12,11 +12,8 @@ exports.prepareClinicData = (clinic) => {
         });
     }
 
-    const specializations = clinic.specializations.split(); 
-
     return {
         ...clinic,
         work_time,
-        specializations
     };
 };
