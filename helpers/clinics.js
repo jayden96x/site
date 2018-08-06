@@ -12,10 +12,8 @@ exports.prepareClinicData = (clinic) => {
         });
     }
 
-    let data = {
+    return {
         ...clinic,
         work_time,
     };
-
-    return data;
 };
